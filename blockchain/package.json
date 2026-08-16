@@ -1,0 +1,1 @@
+{"name":"tourist-safety-chain","version":"1.0.0","scripts":{"compile":"npx hardhat compile","node":"npx hardhat node"},"devDependencies":{"@nomicfoundation/hardhat-toolbox":"^5.0.0","hardhat":"^2.22.18"}}
